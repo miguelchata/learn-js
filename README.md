@@ -1,0 +1,3 @@
+# Learnign JavaScript
+
+My learning javascript journey...
